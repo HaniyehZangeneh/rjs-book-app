@@ -1,0 +1,27 @@
+.search {
+  margin-bottom: 80px;
+}
+
+.search input {
+  width: 280px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1.2rem;
+  color: #242424;
+}
+
+.search input:focus {
+  outline: none;
+  border: 2px solid #ff8800;
+}
+
+.search button {
+  padding: 10px;
+  background-color: #ff8800;
+  color: #242424;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  margin-left: 10px;
+  border: none;
+}

@@ -1,0 +1,26 @@
+.container {
+  display: flex;
+}
+
+.booksCard {
+  flex-grow: 2.6;
+  flex-shrink: 1;
+  flex-basis: 0;
+  min-height: 100vh;
+}
+
+.favorite {
+  flex: 1 1 0;
+  background-color: #ff8800;
+  color: #363333;
+  margin-left: 20px;
+  border-radius: 10px;
+  padding: 10px;
+  height: fit-content;
+}
+
+.favorite h3 {
+  font-size: bolder;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
